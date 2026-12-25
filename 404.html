@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es-VE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#faf6f0">
+  <title>Página no encontrada | Gabela Studio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      background: #faf6f0;
+      color: #302019;
+      font-family: system-ui, sans-serif;
+    }
+
+    body {
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      padding: 24px;
+      box-sizing: border-box;
+      place-items: center;
+    }
+
+    main {
+      width: min(100%, 37rem);
+      padding: clamp(2rem, 8vw, 4.5rem) clamp(1.25rem, 6vw, 4rem);
+      border: 1px solid #e7d5c6;
+      background: #fffaf5;
+      text-align: center;
+      box-sizing: border-box;
+    }
+
+    .brand {
+      margin: 0 0 1.25rem;
+      color: #8a503d;
+      font-size: .75rem;
+      font-weight: 650;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: clamp(2rem, 8vw, 3.75rem);
+      font-weight: 400;
+      line-height: 1.03;
+    }
+
+    .message {
+      margin: 1rem 0 1.75rem;
+      color: #4e3026;
+      line-height: 1.5;
+    }
+
+    a {
+      display: inline-block;
+      padding: .85rem 1.3rem;
+      background: #302019;
+      color: #fffaf5;
+      font-size: .9rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    a:hover { background: #4e3026; }
+    a:focus-visible { outline: 2px solid #8a503d; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">Gabela Studio</p>
+    <h1>Página no encontrada</h1>
+    <p class="message">Vuelve al inicio para ver los servicios y reservar tu cita.</p>
+    <a href="/" id="home">Volver al inicio</a>
+  </main>
+  <script>
+    if (location.protocol === 'file:') {
+      document.getElementById('home').href = './index.html';
+    }
+  </script>
+</body>
+</html>
